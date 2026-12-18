@@ -7,7 +7,7 @@ A software system designed to improve university parking management by automatin
 
 👥 Team Members:
 1. Abdulmonim Farrag
-2. Farida Amr Mohamed Ahmed Farag — Team Leader
+2. Farida Amr Mohamed Ahmed Farag 
 3. Fatema Ayman Abdelhakim
 4. Fatema Mohamed Ali Fouad
 5. Toqa Tamer Galal
