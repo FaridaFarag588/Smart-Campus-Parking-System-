@@ -1,0 +1,9 @@
+{
+  "semester_boundary_months": [2, 7, 9],
+  "fine_due_days": 30,
+  "overdue_suspension_days": 14,
+  "auto_guest_roles": ["faculty", "staff"],
+  "auto_guest_require_previous_visit": true,
+  "auto_guest_require_clear_fines": true,
+  "offline_cache_minutes": 15
+}
