@@ -61,9 +61,9 @@ External systems involved in identity verification and gate integration
 Important System Features
 FeatureDescription Vehicle Registration Allows eligible users to register their vehicles.Digital PermitsSupports permit applications, verification, approval, and renewal. Parking Availability Displays available parking spaces across campus zones.Visitor ManagementSupports guest requests and temporary access passes.Vehicle RecognitionUses license-plate recognition to identify vehicles.Gate ControlSupports automated entry and authorized manual overrides.Violation ManagementRecords violations and supports fine management.
 Reports Provide parking records and information for administrators.
-# Project Scope Notes;
+# Project Scope Notes:
 The documents distinguish between software functionality and activities outside the proposed system scope.
 For example, physically expanding parking facilities is not part of the software solution. The system can, however, provide utilization and peak-demand information to support future planning.
 The Phase 1 specification also identifies certain exclusions, including tracking the duration of a user's stay on campus and providing a user feedback or rating section.
-Repository Structure
+
 
