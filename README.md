@@ -6,11 +6,12 @@ Smart Campus Parking System (SCPS)
 A software system designed to improve university parking management by automating vehicle registration, digital parking permits, parking availability monitoring, visitor access, violation tracking, and electronic gate control.
 
 👥 Team Members:
-1. Farida Amr Mohamed Ahmed Farag — Team Leader
-2. Fatema Ayman Abdelhakim
-3. Fatema Mohamed Ali Fouad
-4. Toqa Tamer Galal
-5. Abdulmonim Farrag
+1. Abdulmonim Farrag
+2. Farida Amr Mohamed Ahmed Farag — Team Leader
+3. Fatema Ayman Abdelhakim
+4. Fatema Mohamed Ali Fouad
+5. Toqa Tamer Galal
+
 
 📎🎓 Instructor:
 - Dr. Lamiaa Abo Zaid
