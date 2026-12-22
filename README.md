@@ -29,3 +29,6 @@ A software system designed to improve university parking management by automatin
 📦 Project Scope:
 
 The project covers the development of a smart campus parking management system that handles vehicle registration, permits, parking monitoring, visitor management, access control, and violation enforcement. It includes software integration with external services and electronic gate systems. Physical gate construction, hardware manufacturing, gate maintenance, and external law enforcement are outside the software scope.
+
+https://parknova-production.up.railway.app/
+
